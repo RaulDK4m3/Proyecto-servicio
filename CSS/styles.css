@@ -1,0 +1,97 @@
+.header{
+    background-color: #902B3D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.header .logo img{
+    height: 100px;
+    width: auto;
+    justify-content: space-between;
+    height: 80px;
+    padding: 5px 10%;
+}
+.logo img{
+    height: 80px;
+}
+.materias{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #902B3D;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 180px;
+    border-radius: 4px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+.materias a{
+    padding: 10px 15px;
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.btn1{
+    background-color: #902B3D;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.btn1:hover .materias{
+    display: block;
+}
+
+.Cuatrimestres{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.btn1:hover{
+    background-color: #721b2a;
+}
+.materias a:hover{
+    background-color: #721b2a;
+}
+.materias li{
+    list-style: none;
+}
+.dropdown {
+  position: relative;
+}
+.dropdown:hover .materias {
+  display: block;
+}
+.contenido {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #2C3A70; /* Color del contorno */
+  border-radius: 10px;
+  background-color: #f9f9f9; /* Color claro de fondo */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+  text-align: center;
+}
+.contenido h2 {
+  color: black;
+  margin-bottom: 10px;
+}
+
+.contenido p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.contenido video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
